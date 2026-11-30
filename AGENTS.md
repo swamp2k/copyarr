@@ -4,7 +4,7 @@
 
 ## Session Workflow
 
-- Read `README.md`, `NOW.md`, and `docs/AGENT_LOG.md` at the start of every session before making changes.
+- Read `README.md`, `NOW.md`, and `docs/AGENT_LOG.md` at the start of every session before making changes. Also read `HANDOVER.md` when present and follow applicable nested instructions; leave nested instruction files unchanged.
 - Keep `NOW.md` current and update it before ending a session using `Doing`, `State`, `Next step`, `Blocked by`, and `Updated (YYYY-MM-DD)`. Preserve relevant findings, base entries on verified facts, and explicitly mark uncertainty.
 - Before finishing a task or handing off work, append a concise entry to `docs/AGENT_LOG.md` (Date, Agent used, Summary of changes, Gotchas/Decisions, Next steps).
 
